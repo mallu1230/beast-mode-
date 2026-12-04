@@ -1,7 +1,7 @@
 {
   "appId": "com.beastmode.training",
   "appName": "BEAST MODE",
-  "webDir": ".",
+  "webDir": "www",
   "bundledWebRuntime": false,
   "android": {
     "backgroundColor": "#090909"
