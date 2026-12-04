@@ -9,6 +9,7 @@ on:
       - 'sw.js'
       - 'package.json'
       - 'capacitor.config.json'
+      - 'www/**'
       - '.github/workflows/build-apk.yml'
 
 permissions:
